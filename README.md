@@ -13,6 +13,15 @@
 - Redesigned data processing engines handling **millions of records** — 60%+ perf improvement
 - Designed **FedRAMP-compliant audit logging** across Go, Java, .NET, Python services
 
+### Impact at a glance
+
+| | |
+|---|---|
+| **100+ microservices** | migrated to zero-secret IAM auth |
+| **60%+ faster** | data processing via streaming & concurrency |
+| **500+ code reviews** | across Go, Python, Java, .NET services |
+| **50K+ DAU** | features built & maintained (previous role) |
+
 ### Tech I use daily
 
 ```
