@@ -26,7 +26,7 @@ Distributed systems · Cloud security & compliance · High-scale data processing
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HimanshuS01&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HimanshuS01&theme=default&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
